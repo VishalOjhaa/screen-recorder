@@ -6,6 +6,10 @@ A production-ready browser screen recorder built with Next.js, React, and Tailwi
 
 Screen Recorder is a browser-based recording tool that leverages modern Chrome APIs to capture screen activity and microphone audio. The application features a clean, modular architecture with custom React hooks for business logic and reusable components for the UI. Built without external recording libraries, it demonstrates best practices in React development while delivering a premium user experience.
 
+## 🎬 Demo
+
+![Screen Recorder Demo](public/demo.gif)
+
 ## 📸 Screenshots
 
 ### Home
