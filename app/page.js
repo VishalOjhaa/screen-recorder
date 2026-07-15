@@ -104,6 +104,12 @@ export default function Home() {
       if (recordedBlob && !isRecording) handleDownload()
     },
   })
+  useEffect(() => {
+    if (!isRecording && stream) {
+        stopTimer();
+        setStream(null);
+    }
+}, [isRecording]);
 
   // Cleanup stream on unmount
   useEffect(() => {
