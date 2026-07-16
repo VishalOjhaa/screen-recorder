@@ -183,31 +183,6 @@ npm run lint
 5. Click **Stop** or press `S` to finish recording
 6. Click **Download Recording** or press `D` to save as WebM file
 
-## Screenshots
-
-*Note: Screenshots will be added here demonstrating the application interface.*
-
-- [ ] Main interface with empty state
-- [ ] Active recording with live preview
-- [ ] Paused recording state
-- [ ] Completed recording with download option
-
-## Future Improvements
-
-- [ ] Add audio-only recording mode
-- [ ] Implement video annotations/drawing tools
-- [ ] Add recording quality settings (resolution, bitrate)
-- [ ] Support for additional output formats (MP4, GIF)
-- [ ] Cloud storage integration (direct upload)
-- [ ] Recording history and management
-- [ ] Webcam overlay support
-- [ ] Audio level visualization
-- [ ] Recording trimming/editing capabilities
-- [ ] Multi-language support
-- [ ] Customizable keyboard shortcuts
-- [ ] Export settings presets
-- [ ] Picture-in-picture mode for preview
-
 ## Browser Compatibility
 
 - **Chrome**: 72+ (full support)
